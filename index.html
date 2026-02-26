@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GolfTime | Carrito de Compras</title>
+
+  <link rel="icon" type="image/jpeg" href="img/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="estilos.css" />
+  <script src="parcial.js" defer></script>
+</head>
+
+<body>
+  <!-- Contenedor general de modales -->
+  <div id="modal"></div>
+
+  <!-- Mensaje flotante cuando se agrega un producto -->
+  <div id="mensaje-agregado" aria-live="polite"></div>
+
+  <div class="web">
+    <header>
+      <h1>GolfTime | Carrito de Compras</h1>
+    </header>
+
+    <!-- nav de categorías horizontal abajo del header -->
+    <nav id="nav-categorias" aria-label="Navegación de categorías"></nav>
+
+    <main>
+      <!--  Barra superior: SOLO mini-carrito -->
+      <section class="barra-superior">
+        <aside id="mini-carrito" aria-label="Resumen del carrito">
+          <p id="resumen-carrito">
+            <span id="cantidad-carrito">0</span>
+            <span id="texto-carrito"> productos agregados</span>
+          </p>
+
+          <p>
+            Total:
+            <span id="total-carrito">$0</span>
+          </p>
+
+          <button type="button" id="btn-ver-carrito" aria-label="Ver carrito y detalle de la compra">
+            Ver carrito
+          </button>
+        </aside>
+      </section>
+
+      <!-- Catálogo generado dinámicamente -->
+      <ul id="productos" aria-label="Listado de productos">
+        <li class="placeholder-catalogo">Cargando productos…</li>
+      </ul>
+    </main>
+
+    <footer>
+      <ul>
+        <li>Programación I - Final</li>
+        <li>Prof. Corbalán Cristian Ariel</li>
+        <li>Alumna: Maricel Domínguez</li>
+      </ul>
+    </footer>
+  </div>
+</body>
+
+</html>
